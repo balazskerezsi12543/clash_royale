@@ -1,0 +1,58 @@
+body{
+background-image:url(4135t315135.jpg);
+background-repeat: no-repeat;
+background-size: cover;
+
+}
+
+h1{
+text-align: center;
+font-family:'Inter';
+font-style: normal;
+font-weight: 600;
+font-size: 100px;
+line-height: 10px;
+color:orange;
+}
+
+p{
+color:orange;
+font-size: 25px;
+}
+
+.jinxy{
+position: fixed;
+width: 370px;
+height: 473px;
+left: 200px;
+top: 400px;
+border-radius: 45px;
+}
+
+.idk{
+position: fixed;
+width: 750px;
+height: 445px;
+border-radius: 45px;
+left: 996px;
+top: 450px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

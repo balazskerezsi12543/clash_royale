@@ -1,0 +1,50 @@
+body {
+    background: black; 
+    font-family: Arial, sans-serif;
+    color: white;
+    text-align: center;
+}
+
+.hero {
+    padding-top: 120px;
+    min-height: 100vh;
+    background: url('header.jpg') no-repeat;
+}
+
+h1 {
+    font-size: 70px;
+    text-shadow: 0 4px 20px rgba(0,0,0,0.5);
+    margin-bottom: 80px;
+}
+
+.TopButton {
+    margin-bottom: 60px;
+}
+
+.GameplayButton {
+    padding: 24px 40px;
+    background: black;
+    color: white;
+    border-radius: 12px;
+    font-size: 24px;
+    font-weight: 650;
+    text-decoration: none;
+}
+
+.MainButton {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    margin-left: 20px;
+}
+
+.OtherButton {
+    padding: 15px 38px;
+    color: white;
+    border: 2px solid white;
+    border-radius: 10px;
+    font-size: 25px;
+    font-weight: 650;
+    text-decoration: none;
+    backdrop-filter: blur(12px);
+}

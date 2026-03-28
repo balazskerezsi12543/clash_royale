@@ -1,0 +1,79 @@
+body {
+    background-image: url(img/háttér.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+.főcím {
+    font-size: 25px;
+    margin: auto;
+    text-align: center;
+    width: 40%;
+    background-color: lightgray;
+    border-radius: 10px;
+    border: 3px solid black;
+}
+
+h1 {
+    transform: scale(1.5);
+}
+
+.forrás:hover {
+    background-color: #bbbbbb;
+}
+
+p {
+    color: white;
+    text-shadow: #000 0px 0px 2px,#000 0px 0px 2px,#000 0px 0px 2px,#000 0px 0px 2px,#000 0px 0px 2px,#000 0px 0px 2px;
+    font-size: 35px;
+}
+
+.img1 {
+    height: 420px;
+}
+
+.img2 {
+    height: 300px;
+}
+
+.p1 {
+    margin-right: 30px;
+    margin-left: 10px;
+    text-align: right;
+}
+
+.p2 {
+    margin-left: 50px;
+    margin-right: 50px;
+    text-align: left;
+}
+
+a {
+    color: black;
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
